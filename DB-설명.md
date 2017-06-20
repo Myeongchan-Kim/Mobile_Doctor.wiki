@@ -1,7 +1,8 @@
+* 모든 컬럼은 특별한 설명이 없으면 VARCHAR형식입니다. 
 
 ## baby 테이블
 아이들에 대한 익명화된 정보 저장되어 있습니다. 
-* _id : auto increase id 입니다.  
+* _id (INT): auto increase id 입니다.  
 * Aid : 전송받은 기기 device ID  
 * baby_id : 해당 기기에서 사용하는 아기 번호.  
 참고) Aid + baby_id 이용해서 아이들을 구별합니다.  
